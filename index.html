@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hub Geral</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <div id="app">
+        <!-- Login Page -->
+        <div id="login-page" class="page active">
+            <div class="login-container">
+                <div class="login-card">
+                    <div class="login-header">
+                        <h1>HUB GERAL</h1>
+                        <p>Faça login para acessar sua central de controle</p>
+                    </div>
+                    <form id="login-form" class="login-form">
+                        <div class="input-group">
+                            <i class="fas fa-user"></i>
+                            <input type="text" id="username" placeholder="Usuário" required>
+                        </div>
+                        <div class="input-group">
+                            <i class="fas fa-lock"></i>
+                            <input type="password" id="password" placeholder="Senha" required>
+                        </div>
+                        <button type="submit" class="login-btn">
+                            <span>Entrar</span>
+                            <i class="fas fa-arrow-right"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+
+        <!-- Hub Page -->
+        <div id="hub-page" class="page">
+            <div class="hub-container">
+                <div class="hub-header">
+                    <h1>HUB GERAL</h1>
+                    <p>Central de controle para todos os seus dashboards.</p>
+                    <p>Escolha a visualização que precisa e tenha insights poderosos na palma da sua mão.</p>
+                </div>
+                
+                <div class="cards-grid">
+                    <div class="card" data-section="compras">
+                        <div class="card-icon">
+                            <i class="fas fa-shopping-cart"></i>
+                        </div>
+                        <div class="card-content">
+                            <h3>Compras</h3>
+                            <p>Informações Gerais Sobre Compras</p>
+                        </div>
+                    </div>
+                    
+                    <div class="card" data-section="producao">
+                        <div class="card-icon">
+                            <i class="fas fa-industry"></i>
+                        </div>
+                        <div class="card-content">
+                            <h3>Produção</h3>
+                            <p>Informações Gerais Sobre Produção</p>
+                        </div>
+                    </div>
+                    
+                    <div class="card" data-section="comercial">
+                        <div class="card-icon">
+                            <i class="fas fa-handshake"></i>
+                        </div>
+                        <div class="card-content">
+                            <h3>Comercial</h3>
+                            <p>Informações Gerais Sobre o Comercial</p>
+                        </div>
+                    </div>
+                    
+                    <div class="card" data-section="custos">
+                        <div class="card-icon">
+                            <i class="fas fa-dollar-sign"></i>
+                        </div>
+                        <div class="card-content">
+                            <h3>Custos</h3>
+                            <p>Informações Gerais Sobre Custos</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <button id="logout-btn" class="logout-btn">
+                    <i class="fas fa-sign-out-alt"></i>
+                    <span>Sair</span>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
